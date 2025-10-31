@@ -1,4 +1,4 @@
-# GoWagr <È
+# GoWagr
 
 Sports betting platform where users pick **More** or **Less** on player stats and win up to **100X** their cash.
 
