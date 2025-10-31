@@ -8,7 +8,7 @@ export const WinUpToo = () => {
       <section className={"relative"}>
         <div
           className={
-            "clip-slant lg:custom-lg xl:custom-xl 2xl:custom-2xl bg-custom-spiral  bg-no-repeat bg-cover z-50 min-h-[100vh] h-[100vh] relative justify-center flex flex-col"
+            "clip-slant lg:custom-lg xl:custom-xl 2xl:custom-2xl bg-custom-spiral bg-no-repeat bg-cover z-50 h-[100vh] xl:h-[100vh] relative justify-center flex flex-col"
           }
         >
           <div className={"flex flex-col gap-y-14"}>
